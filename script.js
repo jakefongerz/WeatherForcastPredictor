@@ -9,10 +9,10 @@ const app = Vue.createApp({
       coordinates: "Loading..",
       current_temp: "Loading...",
       current_max: "Fetchinginging",
-      current_min: "getting her rn...",
+      current_min: "Here we go...",
       current_hum: "getting atm..",
       current_pres: "loading her up",
-      current_description: "Loading",
+      current_description: "almost there...",
       forecast: [],
       states: Array.from({ length: 40}, (_, i) => `${"gray"}`),
       unlikely: 0,
@@ -61,7 +61,6 @@ const app = Vue.createApp({
 
         this.errorApi = true;
         });
-
 
 
     },
